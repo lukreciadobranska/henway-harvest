@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Henway Harvest</string>
+
+    <string name="splash_title">HENWAY HARVEST</string>
+    <string name="splash_subtitle">BRING THE ROWS IN BEFORE THE STORM</string>
+    <string name="splash_loading">LOADING THE FIELD</string>
+
+    <string name="menu_title">HENWAY HARVEST</string>
+    <string name="menu_tagline">SWEEP THE LANES · BEAT THE STORM</string>
+    <string name="menu_hint">FOUR RIPE SHEAVES, THEN THE BARN DOOR</string>
+    <string name="menu_first_run">FIRST DAY ON THE FARM</string>
+    <string name="play">PLAY</string>
+    <string name="rules">RULES</string>
+    <string name="settings">SETTINGS</string>
+
+    <string name="stat_best_harvest">BEST HARVEST</string>
+    <string name="stat_best_day">BEST DAY</string>
+    <string name="stat_weather">WEATHER</string>
+    <string name="stat_basket">BASKET</string>
+    <string name="stat_harvest">HARVEST</string>
+    <string name="stat_banked">BANKED</string>
+    <string name="stat_spilled">SPILLED</string>
+    <string name="stat_days">DAYS CLEARED</string>
+
+    <string name="game_day_format">DAY %1$d</string>
+    <string name="game_days_format">OF %1$d</string>
+    <string name="game_quota_format">%1$d / %2$d IN</string>
+    <string name="game_basket_format">%1$d/%2$d</string>
+    <string name="game_hint">PRESS A DIRECTION TO STEP ONE PLOT · HOLD WAITS FOR A TRACTOR</string>
+    <string name="ctl_left">LEFT</string>
+    <string name="ctl_up">GO</string>
+    <string name="ctl_down">DOWN</string>
+    <string name="ctl_right">RIGHT</string>
+    <string name="ctl_hold">HOLD</string>
+    <string name="whistle">WHISTLE</string>
+    <string name="nerve_format">%1$d NERVE</string>
+    <string name="banner_barn">BARN LOCKED IN</string>
+    <string name="banner_basket_full">BASKET FULL</string>
+    <string name="banner_not_ready">NOT RIPE YET</string>
+
+    <string name="over_caught">CAUGHT IN THE ROWS</string>
+    <string name="over_storm">STORM CLOSED IN</string>
+    <string name="over_season">SEASON CLEARED</string>
+    <string name="over_caught_note">A LANE CLOSED BEFORE YOU DID</string>
+    <string name="over_storm_note">THE RAIN BEAT YOU TO THE DOOR</string>
+    <string name="over_season_note">EVERY ROW IS UNDER COVER</string>
+    <string name="over_record">NEW BEST HARVEST</string>
+    <string name="play_again">PLAY AGAIN</string>
+    <string name="menu">MENU</string>
+
+    <string name="rules_title">FIELD GUIDE</string>
+    <string name="rules_beat_title">THE BEAT</string>
+    <string name="rules_beat_body">Every press is one beat. The farmhand steps one plot, every tractor moves on, and the weather spends one charge. Wait too long and the field takes a beat anyway.</string>
+    <string name="rules_ripe_title">RIPENESS</string>
+    <string name="rules_ripe_body">Only amber sheaves lift. Green ones are not ready, and the ones that darken have turned and wither off the field.</string>
+    <string name="rules_nerve_title">NERVE</string>
+    <string name="rules_nerve_body">Finish a beat beside a tractor and you gain nerve. Three nerve buys one whistle, and every tractor near you holds for a beat.</string>
+    <string name="rules_door_title">THE DOOR</string>
+    <string name="rules_door_body">Four in the basket is a full load. Walk it to the barn to bank it. Get caught and the load you carry sinks into the mud.</string>
+
+    <string name="settings_title">FIELD OPTIONS</string>
+    <string name="set_pace_title">STORM PACE</string>
+    <string name="set_pace_body">How long the field waits before it moves without you.</string>
+    <string name="set_pace_gentle">GENTLE</string>
+    <string name="set_pace_steady">STEADY</string>
+    <string name="set_trail_title">GUIDE TRAIL</string>
+    <string name="set_trail_body">Wash the plots each tractor sweeps next.</string>
+    <string name="set_bold_title">BOLD SHEAVES</string>
+    <string name="set_bold_body">Outline ripe sheaves for brighter screens.</string>
+    <string name="set_records_title">RECORDS</string>
+    <string name="set_records_body">Clear the best harvest and the best day.</string>
+    <string name="set_records_action">RESET RECORDS</string>
+
+    <string name="dialog_reset_title">CLEAR THE LEDGER</string>
+    <string name="dialog_reset_body">The best harvest and the best day will be set to zero.</string>
+    <string name="dialog_reset_confirm">RESET</string>
+    <string name="dialog_reset_dismiss">KEEP</string>
+    <string name="dialog_pause_title">THE FIELD WAITS</string>
+    <string name="dialog_pause_body">The tractors hold until you are ready.</string>
+    <string name="dialog_resume">RESUME</string>
+
+    <string name="cd_logo">Henway Harvest emblem</string>
+    <string name="cd_pause">Pause the day</string>
+    <string name="cd_farmhand">Farmhand on the field</string>
+    <string name="cd_tractor">Tractor in the lane</string>
+    <string name="cd_sheaf">Ripe sheaf</string>
+    <string name="cd_pumpkin">Headland pumpkin</string>
+    <string name="cd_barn">Barn door</string>
+    <string name="cd_weather">Weather charges left</string>
+    <string name="sd_on">on</string>
+    <string name="sd_off">off</string>
+    <string name="sd_whistle_ready">Ready</string>
+    <string name="sd_whistle_locked">Needs three nerve</string>
+    <string name="sd_pace_selected">selected</string>
+</resources>
